@@ -348,7 +348,7 @@ class _RepoItemState extends State<RepoItem> {
 
 上面代码有两点需要注意：
 
-1. 在构建项目拥有者头像时调用了`gmAvatar(…)`方法，该方法是是一个全局工具函数，专门用于获取头像图片，实现如下：
+1. 在构建项目拥有者头像时调用了`gmAvatar(…)`方法，该方法是一个全局工具函数，专门用于获取头像图片，实现如下：
 
    ```dart
    Widget gmAvatar(String url, {
