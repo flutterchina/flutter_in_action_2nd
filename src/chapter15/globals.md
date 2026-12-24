@@ -128,7 +128,7 @@ class ThemeModel extends ProfileChangeNotifier {
 
 ### 3. APP语言状态
 
-当APP语言选为跟随系统（Auto）时，在系通语言改变时，APP语言会更新；当用户在APP中选定了具体语言时（美国英语或中文简体），则APP便会一直使用用户选定的语言，不会再随系统语言而变。语言状态类定义如下：
+当APP语言选为跟随系统（Auto）时，在系统语言改变时，APP语言会更新；当用户在APP中选定了具体语言时（美国英语或中文简体），则APP便会一直使用用户选定的语言，不会再随系统语言而变。语言状态类定义如下：
 
 ```dart
 class LocaleModel extends ProfileChangeNotifier {

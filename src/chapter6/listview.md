@@ -183,7 +183,7 @@ ListView 内部组合了 Scrollable、Viewport 和 Sliver，需要注意：
 
 1. ListView 中的列表项组件都是 RenderBox，**并不是 Sliver**， 这个一定要注意。
 2. 一个 ListView 中只有一个Sliver，对列表项进行按需加载的逻辑是 Sliver 中实现的。
-3. ListView 的 Sliver 默认是 SliverList，如果指定了 `itemExtent` ，则会使用 SliverFixedExtentList；如果 `prototypeItem ` 属性不为空，则会使用 SliverPrototypeExtentList，无论是是哪个，都实现了子组件的按需加载模型。
+3. ListView 的 Sliver 默认是 SliverList，如果指定了 `itemExtent` ，则会使用 SliverFixedExtentList；如果 `prototypeItem ` 属性不为空，则会使用 SliverPrototypeExtentList，无论是哪个，都实现了子组件的按需加载模型。
 
 
 
